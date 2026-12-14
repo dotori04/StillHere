@@ -17,8 +17,8 @@
 namespace
 {
     constexpr const TCHAR* Cultures[] = {TEXT("en"), TEXT("ja"), TEXT("ko"), TEXT("es")};
-    constexpr TCHAR Section[] = TEXT("StillHere.Language");
-    constexpr TCHAR Namespace[] = TEXT("StillHere.Translations");
+    constexpr TCHAR LanguageSettingsSection[] = TEXT("StillHere.Language");
+    constexpr TCHAR TranslationNamespace[] = TEXT("StillHere.Translations");
     int32 SelectedIndex = 0;
 
     bool ApplyLanguage(int32 Index)
@@ -27,15 +27,15 @@ namespace
         constexpr int32 TranslationColumns[] = {1, 2, 0, 3};
         static_assert(UE_ARRAY_COUNT(Cultures) == UE_ARRAY_COUNT(TranslationColumns));
 
-        FString Catalog;
-        if (!FFileHelper::LoadFileToString(Catalog, *(FPaths::ProjectContentDir() / TEXT("StillHere/Localization/Translations.tsv"))))
+        FString CatalogContents;
+        if (!FFileHelper::LoadFileToString(CatalogContents, *(FPaths::ProjectContentDir() / TEXT("StillHere/Localization/Translations.tsv"))))
         {
             UE_LOG(LogTemp, Error, TEXT("Still Here translation catalog could not be loaded."));
             return false;
         }
 
         TArray<FString> Lines;
-        Catalog.ParseIntoArrayLines(Lines, true);
+        CatalogContents.ParseIntoArrayLines(Lines, true);
         FTextLocalizationResource Translations;
         for (int32 Line = 1; Line < Lines.Num(); ++Line)
         {
@@ -47,7 +47,7 @@ namespace
                 continue;
             }
             for (FString& Field : Fields) { Field.ReplaceInline(TEXT("\\n"), TEXT("\n")); }
-            Translations.AddEntry(Namespace, Fields[0], Fields[0], Fields[TranslationColumns[Index]], 0);
+            Translations.AddEntry(TranslationNamespace, Fields[0], Fields[0], Fields[TranslationColumns[Index]], 0);
         }
         SelectedIndex = Index;
         FTextLocalizationManager::Get().UpdateFromLocalizationResource(Translations);
@@ -58,7 +58,7 @@ namespace
 FText SHLanguage::Text(const FString& Source)
 {
     FText Result;
-    return FText::FindTextInLiveTable_Advanced(Namespace, Source, Result, &Source) ? Result : FText::FromString(Source);
+    return FText::FindTextInLiveTable_Advanced(TranslationNamespace, Source, Result, &Source) ? Result : FText::FromString(Source);
 }
 
 FText SHLanguage::Text(const FText& Source)
@@ -67,7 +67,7 @@ FText SHLanguage::Text(const FText& Source)
     if (!Original || Original->IsEmpty()) { return Source; }
     const FString String = Original->Replace(TEXT("\r\n"), TEXT("\n"));
     FText Result;
-    return FText::FindTextInLiveTable_Advanced(Namespace, String, Result, &String) ? Result : Source;
+    return FText::FindTextInLiveTable_Advanced(TranslationNamespace, String, Result, &String) ? Result : Source;
 }
 
 TArray<FText> SHLanguage::GetNames()
@@ -84,7 +84,7 @@ int32 SHLanguage::GetSelectedIndex()
 void SHLanguage::Select(int32 Index)
 {
     if (Index == SelectedIndex || !ApplyLanguage(Index)) { return; }
-    GConfig->SetString(Section, TEXT("Language"), Cultures[Index], GGameUserSettingsIni);
+    GConfig->SetString(LanguageSettingsSection, TEXT("Language"), Cultures[Index], GGameUserSettingsIni);
     GConfig->Flush(false, GGameUserSettingsIni);
 }
 
@@ -92,7 +92,7 @@ void USHLanguageSettings::Initialize(FSubsystemCollectionBase& Collection)
 {
     Super::Initialize(Collection);
     FString SavedLanguage;
-    GConfig->GetString(Section, TEXT("Language"), SavedLanguage, GGameUserSettingsIni);
+    GConfig->GetString(LanguageSettingsSection, TEXT("Language"), SavedLanguage, GGameUserSettingsIni);
     const int32 Index = Algo::IndexOfByPredicate(Cultures, [&SavedLanguage](const TCHAR* Culture) { return SavedLanguage == Culture; });
     ApplyLanguage(Index == INDEX_NONE ? 0 : Index);
 }

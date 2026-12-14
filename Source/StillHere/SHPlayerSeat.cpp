@@ -3,6 +3,7 @@
 
 #include "Animation/AnimSequence.h"
 #include "Camera/CameraComponent.h"
+#include "Engine/World.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/Controller.h"
 
@@ -30,6 +31,12 @@ void ASHPlayerCharacter::Sit(ASHSeat* Seat)
 void ASHPlayerCharacter::Stand()
 {
     if (IsSeated() && !IsChangingSeatPose()) { BeginSeatMotion(ESeatMotion::StandUp); }
+}
+
+float ASHPlayerCharacter::GetSeatedSeconds() const
+{
+    return IsSeated() && !IsChangingSeatPose()
+        ? static_cast<float>(GetWorld()->GetTimeSeconds() - SeatSettledTime) : 0.0f;
 }
 
 void ASHPlayerCharacter::BeginSeatMotion(ESeatMotion Motion)
@@ -97,6 +104,10 @@ void ASHPlayerCharacter::TickSeatMotion(float DeltaSeconds)
         ViewCamera->SetRelativeLocation(StandingCameraOffset);
         bUseControllerRotationYaw = true;
         GetCharacterMovement()->SetMovementMode(MOVE_Walking);
+    }
+    else
+    {
+        SeatSettledTime = GetWorld()->GetTimeSeconds();
     }
 }
 

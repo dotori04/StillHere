@@ -27,6 +27,8 @@
 namespace
 {
     constexpr float PhoneAlertDelay = 0.6f;
+    constexpr float StandPromptHoldSeconds = 2.5f;
+    constexpr float StandPromptFadeSeconds = 0.5f;
     const FName DaughterAlertRow(TEXT("DaughterAlert"));
     const FName MotherAlertRow(TEXT("MotherAlert"));
     const FName FirstDayWakeRow(TEXT("FirstDayWake"));
@@ -646,12 +648,18 @@ void ASHWeatherHUD::DrawHUD()
         ? SHLanguage::Text(TEXT("H  화면 안내 전환")).ToString() : FString());
     const bool bEndingReady = Phone && Phone->HasReply() && bReplyReflectionShown && !IsNarrationVisible();
     const bool bSeated = Player->IsSeated();
-    if (!bSeated && bEndingReady && IsAtEndingWindow(*Player)) { GameplayCards->SetInteraction(SHLanguage::Text(TEXT("F  호수 바라보기")).ToString()); }
-    else if (!bSeated && !GetInspectableScene(*Player).IsNone()) { GameplayCards->SetInteraction(SHLanguage::Text(TEXT("F  자세히 보기")).ToString()); }
+    if (bSeated)
+    {
+        const float Opacity = 1.0f - FMath::SmoothStep(
+            StandPromptHoldSeconds, StandPromptHoldSeconds + StandPromptFadeSeconds, Player->GetSeatedSeconds());
+        GameplayCards->SetInteraction(Opacity > 0.0f ? Player->GetFurnitureInteractionPrompt().ToString() : FString(), Opacity);
+    }
+    else if (bEndingReady && IsAtEndingWindow(*Player)) { GameplayCards->SetInteraction(SHLanguage::Text(TEXT("F  호수 바라보기")).ToString()); }
+    else if (!GetInspectableScene(*Player).IsNone()) { GameplayCards->SetInteraction(SHLanguage::Text(TEXT("F  자세히 보기")).ToString()); }
     else
     {
         const FText Prompt = Player->GetFurnitureInteractionPrompt();
-        GameplayCards->SetInteraction(Prompt.IsEmpty() && bEndingReady && !bSeated
+        GameplayCards->SetInteraction(Prompt.IsEmpty() && bEndingReady
             ? SHLanguage::Text(TEXT("호수가 보이는 창으로")).ToString() : Prompt.ToString());
     }
 }

@@ -88,6 +88,7 @@ public:
     bool IsCabinStay() const { return bCabinStay; }
     bool IsLookingAtBed() const;
     bool IsSeated() const;
+    float GetSeatedSeconds() const;
     FText GetFurnitureInteractionPrompt() const;
     bool CanSleep() const;
     bool HasNextMorning() const;
@@ -308,6 +309,7 @@ private:
     FRotator SeatLookStart = FRotator::ZeroRotator;
     FRotator SeatFacing = FRotator::ZeroRotator;
     float SeatMotionElapsed = 0.0f;
+    double SeatSettledTime = 0.0;
     float SeatCameraPitch = 0.0f;
     float TargetFOV = 80.0f;
     bool bStartingViewChecked = false;

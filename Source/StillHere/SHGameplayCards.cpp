@@ -89,10 +89,11 @@ void SSHGameplayCards::SetStatus(const FString& Title, const FString& Detail, co
     StatusTitle->SetColorAndOpacity(bWarning ? FLinearColor(1.0f, 0.68f, 0.64f) : SHGlass::White);
 }
 
-void SSHGameplayCards::SetInteraction(const FString& Prompt)
+void SSHGameplayCards::SetInteraction(const FString& Prompt, float Opacity)
 {
     const bool bHasKey = Prompt.StartsWith(TEXT("F  "));
     KeyBadge->SetVisibility(bHasKey ? EVisibility::HitTestInvisible : EVisibility::Collapsed);
     SetLine(*ActionLabel, bHasKey ? Prompt.RightChop(3) : Prompt);
-    ActionCard->SetVisibility(Prompt.IsEmpty() ? EVisibility::Collapsed : EVisibility::HitTestInvisible);
+    ActionCard->SetRenderOpacity(Opacity);
+    ActionCard->SetVisibility(Prompt.IsEmpty() || Opacity <= 0.0f ? EVisibility::Collapsed : EVisibility::HitTestInvisible);
 }

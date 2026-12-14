@@ -1,0 +1,7 @@
+Still Here — End User License Agreement
+
+You may install and play this copy of Still Here. Unreal Engine technology may be used, reproduced, displayed, and publicly performed solely as an inseparable, object-code part of the game and to the extent necessary for permitted use of the game.
+
+To the fullest extent permitted by applicable law, all representations, warranties, conditions, and liabilities related to the Unreal Engine licensed technology are expressly disclaimed.
+
+Third-party materials are subject to their own licenses. This agreement does not limit rights granted by those licenses or any rights that cannot be waived by law. See ThirdPartyNotices.txt and the accompanying license files for details.

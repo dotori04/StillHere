@@ -1,0 +1,323 @@
+ko	en	ja	es
+언어	Language	言語	Idioma
+게임 시작	Start Game	ゲームを始める	Jugar
+오두막에 머물기	Stay at the cabin	キャビンで過ごす	Quedarse en la cabaña
+이야기 시작	Start the story	物語を始める	Empezar la historia
+오두막 {0}일차	Cabin day {0}	キャビンでの{0}日目	Día {0} en la cabaña
+H  화면 안내 전환	H  Toggle HUD	H  HUD表示切替	H  Alternar interfaz
+타이틀로	Title screen	タイトルへ	Pantalla de título
+설정	Settings	設定	Ajustes
+오두막 불러오는 중	Loading the cabin	キャビンを読み込み中	Cargando la cabaña
+셰이더 준비 중	Preparing shaders	シェーダーを準備中	Preparando sombreadores
+사용자 지정	Custom	カスタム	Personalizado
+낮음	Low	低	Bajo
+보통	Medium	中	Medio
+높음	High	高	Alto
+매우 높음	Epic	最高	Épico
+시네마틱	Cinematic	シネマティック	Cinemático
+화면	Display	画面	Pantalla
+그래픽	Graphics	グラフィック	Gráficos
+소리	Audio	サウンド	Sonido
+게임 종료	Quit Game	ゲームを終了	Salir del juego
+돌아가기	Back	戻る	Volver
+적용	Apply	適用	Aplicar
+게임을 종료할까요?	Quit the game?	ゲームを終了しますか？	¿Salir del juego?
+이 화면 설정을 유지할까요?	Keep these display settings?	この画面設定を維持しますか？	¿Conservar estos ajustes de pantalla?
+{0}초 뒤 이전 화면 설정으로 돌아갑니다.	Reverting to the previous display settings in {0} seconds.	{0}秒後に元の画面設定に戻ります。	Se restaurarán los ajustes anteriores en {0} segundos.
+취소	Cancel	キャンセル	Cancelar
+되돌리기	Revert	元に戻す	Restaurar
+종료	Quit	終了	Salir
+유지	Keep	維持	Conservar
+화면 모드	Display mode	画面モード	Modo de pantalla
+창 모드	Windowed	ウィンドウ	Ventana
+테두리 없는 창	Borderless	ボーダーレス	Sin bordes
+전체 화면	Fullscreen	フルスクリーン	Pantalla completa
+해상도	Resolution	解像度	Resolución
+프레임 제한	Frame rate limit	フレームレート上限	Límite de FPS
+수직 동기화	VSync	垂直同期	Sincronización vertical
+켜짐	On	オン	Sí
+꺼짐	Off	オフ	No
+화면 모드와 해상도는 독립 실행에서 변경할 수 있습니다.	Display mode and resolution can be changed in standalone play.	画面モードと解像度はスタンドアロン実行時に変更できます。	El modo de pantalla y la resolución se pueden cambiar al ejecutar el juego por separado.
+전체 화질	Quality preset	画質プリセット	Ajuste de calidad
+시야 거리	View distance	描画距離	Distancia de dibujado
+안티앨리어싱	Anti-aliasing	アンチエイリアス	Antialiasing
+그림자	Shadows	影	Sombras
+전역 조명	Global illumination	グローバルイルミネーション	Iluminación global
+반사	Reflections	反射	Reflejos
+후처리	Post-processing	ポストプロセス	Posprocesado
+텍스처	Textures	テクスチャ	Texturas
+시각 효과	Visual effects	視覚効果	Efectos visuales
+식생	Foliage	植生	Vegetación
+셰이딩	Shading	シェーディング	Sombreado
+지형	Terrain	地形	Terreno
+마스터 볼륨	Master volume	マスター音量	Volumen general
+배경 음악	Music	BGM	Música
+효과음 · 환경음	Effects and ambience	効果音・環境音	Efectos y ambiente
+F  일어서기	F  Stand up	F  立つ	F  Levantarse
+F  앉기	F  Sit	F  座る	F  Sentarse
+F  잠들기	F  Go to sleep	F  眠る	F  Dormir
+F  조명 끄기	F  Turn off lamp	F  ランプを消す	F  Apagar lámpara
+F  조명 켜기	F  Turn on lamp	F  ランプをつける	F  Encender lámpara
+F  난로 끄기	F  Put out the fire	F  ストーブの火を消す	F  Apagar el fuego
+F  난로에 불 지피기	F  Light the stove	F  ストーブに火をつける	F  Encender la estufa
+F  실내 조명 전환	F  Toggle room lights	F  室内照明を切り替える	F  Cambiar la luz interior
+F  문 열기 / 닫기	F  Open / close door	F  ドアを開閉する	F  Abrir / cerrar puerta
+새 노트가 열렸어요	New note unlocked	新しいメモが開放されました	Nueva nota desbloqueada
+쉼 포인트  +{0} P	Rest points  +{0} P	休息ポイント  +{0} P	Puntos de descanso  +{0} P
+[Q]  휴대폰 확인	[Q]  Check phone	[Q]  スマホを確認	[Q]  Mirar el móvil
+눈꺼풀이 자꾸 감긴다. 오늘은 이만 자야겠다.	I can barely keep my eyes open. Time to call it a night.	まぶたが何度も落ちてくる。今日はもう寝よう。	Se me cierran los ojos. Por hoy será mejor irme a dormir.
+가구 배치	Furniture placement	家具の配置	Colocar muebles
+옮길 가구를 보고 왼쪽 클릭	Look at a piece of furniture and left-click to move it	動かしたい家具を見て左クリック	Mira un mueble y haz clic izquierdo para moverlo
+Q  꾸미기     E  마치기	Q  Decorate     E  Finish	Q  模様替え     E  終了	Q  Decorar     E  Terminar
+Backspace  취소	Backspace  Cancel	Backspace  キャンセル	Retroceso  Cancelar
+왼쪽 클릭  놓기     Backspace  취소	Left-click  Place     Backspace  Cancel	左クリック  置く     Backspace  キャンセル	Clic izquierdo  Colocar     Retroceso  Cancelar
+     B  보관	     B  Store	     B  収納	     B  Guardar
+     E  마치기	     E  Finish	     E  終了	     E  Terminar
+휠  회전     Ctrl  회전 고리	Wheel  Rotate     Ctrl  Rotation rings	ホイール  回転     Ctrl  回転リング	Rueda  Girar     Ctrl  Anillos de giro
+휠  회전     Ctrl  회전축     Space / Shift  높이	Wheel  Rotate     Ctrl  Rotation axes     Space / Shift  Height	ホイール  回転     Ctrl  回転軸     Space / Shift  高さ	Rueda  Girar     Ctrl  Ejes de giro     Espacio / Mayús  Altura
+이곳에는 놓을 수 없어요	Can't place that here	ここには置けません	No se puede colocar aquí
+고리를 끌어 회전   ·   Ctrl을 놓고 클릭하면 배치	Drag a ring to rotate · Release Ctrl and click to place	リングをドラッグして回転 · Ctrlを離してクリックで配置	Arrastra un anillo para girar · Suelta Ctrl y haz clic para colocar
+여행 {0}일차	Trip day {0}	旅の{0}日目	Día {0} del viaje
+Q  휴대폰     E  가구 배치	Q  Phone     E  Arrange furniture	Q  スマホ     E  家具の配置	Q  Móvil     E  Colocar muebles
+F  호수 바라보기	F  Look out over the lake	F  湖を眺める	F  Contemplar el lago
+F  자세히 보기	F  Take a closer look	F  よく見る	F  Mirar de cerca
+호수가 보이는 창으로	Go to the window overlooking the lake	湖が見える窓へ	Ve a la ventana que da al lago
+홈 화면	Home screen	ホーム画面	Pantalla de inicio
+서윤이 엄마 · 메시지	Seoyun’s mom · Message	ソユンの母 · メッセージ	Mamá de Seoyun · Mensaje
+서윤 · 읽지 않은 메시지	Seoyun · Unread message	ソユン · 未読メッセージ	Seoyun · Mensaje sin leer
+뒤로	Back	戻る	Volver
+열기	Open	開く	Abrir
+메시지	Messages	メッセージ	Mensajes
+사진	Photos	写真	Fotos
+메모	Notes	メモ	Notas
+오두막 꾸미기	Decorate the cabin	キャビンの模様替え	Decorar la cabaña
+가구	Furniture	家具	Muebles
+보관함	Storage	収納	Almacén
+마감재	Finishes	内装材	Acabados
+하늘	Sky	空	Cielo
+쉼 포인트	Rest points	休息ポイント	Puntos de descanso
+분당 +{0} P	+{0} P per minute	毎分 +{0} P	+{0} P por minuto
+사용 중	In use	使用中	En uso
+{0} P 구매	Buy for {0} P	{0} Pで購入	Comprar por {0} P
+하늘 설정을 저장할 수 없어요.	Couldn't save the sky settings.	空の設定を保存できませんでした。	No se pudieron guardar los ajustes del cielo.
+보관 중인 가구가 없어요. 배치 중 B를 누르면 여기에 보관돼요.	No furniture in storage. Press B while placing a piece to store it here.	収納中の家具がありません。配置中にBを押すとここに収納できます。	No hay muebles guardados. Pulsa B mientras colocas uno para guardarlo aquí.
+구매할 가구가 없어요.	No furniture available to buy.	購入できる家具がありません。	No hay muebles a la venta.
+보관 중 {0}개	{0} in storage	収納中 {0}点	{0} en el almacén
+{0}   ·   배치 시 +{1}%	{0}   ·   +{1}% when placed	{0}   ·   配置時 +{1}%	{0}   ·   +{1}% al colocarlo
+자리에서 일어나 실내의 빈 바닥을 바라보고 가구를 꺼내세요.	Stand up and look at an open patch of floor indoors to take out furniture.	立ち上がって室内の空いた床を見てから家具を取り出してください。	Levántate y mira hacia un espacio libre del suelo dentro de la cabaña para sacar el mueble.
+배치	Place	配置	Colocar
+구매	Buy	購入	Comprar
+포인트 부족	Not enough points	ポイント不足	Puntos insuficientes
+배치 중 Backspace를 누르면 보관함으로 돌아가요.	Press Backspace while placing a piece to return it to storage.	配置中にBackspaceを押すと収納に戻ります。	Pulsa Retroceso mientras colocas un mueble para devolverlo al almacén.
+구매한 가구는 보관함에서 꺼낼 수 있어요.	Purchased furniture can be taken out of storage.	購入した家具は収納から取り出せます。	Puedes sacar del almacén los muebles que compres.
+메모 보기	Read notes	メモを見る	Leer notas
+마감재를 저장할 수 없어요.	Couldn't save the finish.	内装材を保存できませんでした。	No se pudo guardar el acabado.
+적용 중	In use	適用中	En uso
+보내기   ·   {0}	Send   ·   {0}	送信   ·   {0}	Enviar   ·   {0}
+크게 보기	Enlarge	拡大する	Ampliar
+사진 닫기	Close photo	写真を閉じる	Cerrar foto
+진행 초기화를 저장하지 못했어요.	Couldn't save the progress reset.	進行状況のリセットを保存できませんでした。	No se pudo guardar el reinicio del progreso.
+진행을 초기화했어요. 오두막을 다시 불러옵니다.	Progress reset. Reloading the cabin.	進行状況をリセットしました。キャビンを読み込み直します。	Se ha reiniciado el progreso. Volviendo a cargar la cabaña.
+상품을 불러올 수 없어요.	Couldn't load the item.	商品を読み込めませんでした。	No se pudo cargar el artículo.
+쉼 포인트가 부족해요.	You don't have enough rest points.	休息ポイントが足りません。	Te faltan puntos de descanso.
+가구를 준비할 수 없어요.	Couldn't prepare the furniture.	家具を用意できませんでした。	No se pudo preparar el mueble.
+구매를 저장할 수 없어요.	Couldn't save the purchase.	購入を保存できませんでした。	No se pudo guardar la compra.
+{0} 1개를 보관함에 담았어요.	Added one {0} to storage.	{0}を1点収納しました。	Se guardó una unidad de {0} en el almacén.
+{0} 세트	{0} set	{0}セット	Juego de {0}
+바닥재	Flooring	床材	Suelo
+벽지	Wall covering	壁材	Revestimiento de pared
+천장	Ceiling	天井	Techo
+베이지 석재	Beige stone	ベージュの石材	Piedra beige
+내추럴 오크	Natural oak	ナチュラルオーク	Roble natural
+헤링본 마루	Herringbone parquet	ヘリンボーンの床	Parqué en espiga
+기존 목재 벽	Original wood walls	元の木壁	Pared original de madera
+아이보리 회벽	Ivory plaster	アイボリーの漆喰	Enlucido marfil
+세이지 벽지	Sage wallpaper	セージ色の壁紙	Papel pintado verde salvia
+기존 목재 천장	Original wood ceiling	元の木天井	Techo original de madera
+백색 목재	Whitewashed wood	白塗りの木材	Madera blanqueada
+아이보리 천장	Ivory ceiling	アイボリーの天井	Techo marfil
+호숫가	Lakeside	湖畔	Orilla del lago
+옅은 푸른 하늘과 낮게 흐르는 구름	Pale blue skies and low drifting clouds	淡い青空と低く流れる雲	Cielo azul pálido y nubes bajas
+살구빛 수평선	Apricot horizon	杏色の水平線	Horizonte albaricoque
+따뜻한 빛이 물드는 구름과 물가	Warm light colors the clouds and shore	暖かな光に染まる雲と水辺	Una luz cálida tiñe las nubes y la orilla
+물안개	Lake mist	水霧	Bruma del lago
+은빛 하늘 아래 안개에 잠긴 능선	Ridges lost in mist under a silver sky	銀色の空の下、霧に沈む稜線	Crestas veladas por la niebla bajo un cielo plateado
+별무리	Starlight	星明かり	Luz de estrellas
+짙푸른 낮을 지나 별이 선명해지는 밤	A deep blue day gives way to a clear starry night	深い青の昼が過ぎ、星がくっきりと輝く夜	El azul profundo del día da paso a una noche estrellada
+방석 식탁 의자	Cushioned dining chair	クッション付きの食卓椅子	Silla de comedor acolchada
+거실 소파	Living room sofa	リビングのソファ	Sofá de salón
+낮은 원목 탁자	Low wooden table	低い木のテーブル	Mesa baja de madera
+원목 식탁	Wooden dining table	木のダイニングテーブル	Mesa de comedor de madera
+현관 수납장	Entryway cabinet	玄関収納	Armario de entrada
+침대 옆 협탁	Bedside table	ベッドサイドテーブル	Mesita de noche
+거실 장스탠드	Floor lamp	フロアランプ	Lámpara de pie
+침실 러그	Bedroom rug	寝室のラグ	Alfombra del dormitorio
+거실 러그	Living room rug	リビングのラグ	Alfombra del salón
+머그컵 두 개	Two mugs	マグカップ二つ	Dos tazas
+칸 나눔 책장	Compartment bookshelf	仕切り付きの本棚	Estantería con compartimentos
+현관 우산꽂이	Umbrella stand	玄関の傘立て	Paragüero
+손잡이 수납 바구니	Storage basket with handles	取っ手付きの収納かご	Cesta con asas
+네 단 서랍장	Four-drawer chest	四段チェスト	Cómoda de cuatro cajones
+침대 세트	Bed set	ベッドセット	Juego de cama
+옷걸이	Coat rack	コート掛け	Perchero
+현관 거울	Entryway mirror	玄関の鏡	Espejo de entrada
+장작	Firewood	薪	Leña
+애들이 엄마랑 떠나던 날, 몇 달이면 나도 간다고 했다. 여기서 하던 일만 마저 끝내고.	The day the kids left with their mom, I said I’d join them in a few months. Once I’d finished up here.	子どもたちが母親と出発した日、あと数か月で僕も行くと言った。こっちの仕事を片づけたら。	El día que los niños se fueron con su madre, les dije que iría en unos meses. En cuanto acabara el trabajo aquí.
+야간조를 한 번 더 뛰면 비행기 값은 나왔다. 그런데 다음 달엔 늘 보낼 돈이 먼저였다.	One more night shift would pay for the flight. Come next month, the money I had to send always came first.	夜勤を一回増やせば航空券代は出た。でも月が変わるたびに、仕送りが先だった。	Un turno de noche más daba para el vuelo. Pero al mes siguiente siempre tocaba enviar dinero primero.
+이번엔 연차부터 냈다. 표를 끊고 막내 운동화를 샀다. 아직 이백이십을 신는 줄 알았다.	This time I took leave first. I booked the flight and bought our youngest some sneakers. I thought they still wore a 220.	今度は先に休みを取った。航空券を買い、下の子にスニーカーを買った。まだ22センチだと思っていた。	Esta vez pedí vacaciones primero. Compré el billete y unas zapatillas para el menor. Creía que aún calzaba 220.
+현관 밖에서 서윤이가 아빠라고 부르는 소리가 났다. 대답하려는데 안에서 먼저 누가 대답했다.	Outside their door, I heard Seoyun call for Dad. Before I could answer, someone inside did.	玄関の外で、ソユンがパパと呼ぶ声がした。返事をしかけたら、中で誰かが先に答えた。	Desde el rellano oí a Seoyun llamar a papá. Iba a contestar cuando alguien respondió desde dentro.
+돌아오는 표를 앞당겼다. 한국에 와서 옛날 사진을 뒤졌고, 넷이 묵었던 이 방을 다시 잡았다.	I moved up my flight home. Back in Korea, I dug through old photos and booked this room where the four of us had stayed.	帰りの便を早めた。韓国に戻って昔の写真を探し、四人で泊まったこの部屋をまた予約した。	Adelanté el vuelo de vuelta. Ya en Corea, rebusqué entre fotos antiguas y reservé esta habitación donde nos alojamos los cuatro.
+나는 그 애가 나를 보고 싶지 않은 줄 알았다. 여기 와서야 알았다. 내가 온다는 말도 못 들었더라.	I thought she didn’t want to see me. It was only here that I found out she hadn’t even been told I was coming.	あの子は僕に会いたくないんだと思っていた。ここに来てやっと知った。僕が来ることさえ聞いていなかった。	Creí que no quería verme. Hasta que llegué aquí no supe que ni siquiera le habían dicho que iba a ir.
+창가에 서 있으니 마지막 빛이 식탁 끝까지 들어왔다.	I stood by the window as the last light reached the far edge of the table.	窓辺に立っていると、最後の光が食卓の端まで差し込んだ。	De pie junto a la ventana, vi cómo la última luz alcanzaba el extremo de la mesa.
+크레딧 및 라이선스	Credits and licenses	クレジットとライセンス	Créditos y licencias
+서윤	Seoyun	ソユン	Seoyun
+서윤이 엄마	Seoyun’s mom	ソユンの母	Mamá de Seoyun
+새 메시지	New message	新着メッセージ	Nuevo mensaje
+알림에 서윤이 이름이 떴다. 무슨 일이 있나.	Seoyun’s name came up in a notification. I wondered if something had happened.	通知にソユンの名前が出た。何かあったんだろうか。	Vi el nombre de Seoyun en una notificación. ¿Habrá pasado algo?
+이 시간에 알림이 오면 달력부터 보게 됐다.	When a notification came at this hour, the first thing I did was check the calendar.	この時間に通知が来ると、まずカレンダーを見るようになっていた。	Cuando llegaba una notificación a esta hora, lo primero que hacía era mirar el calendario.
+지금 전화하면 방해가 될까. 결국 보낸 말은 없었다.	Would I be interrupting if I called now? In the end, I sent nothing.	今電話したら邪魔になるかな。結局、何も送らなかった。	¿La interrumpiría si llamara ahora? Al final no le escribí nada.
+다시 이 방에서 눈을 떴다. 창이 어느 쪽인지 아직도 눈 감고 알 수 있었다.	I woke up in this room again. I still knew which way the window was with my eyes closed.	またこの部屋で目を覚ました。目を閉じたままでも、窓がどちらにあるかまだ分かった。	Volví a despertar en esta habitación. Todavía sabía hacia dónde quedaba la ventana con los ojos cerrados.
+아침에 눈을 떴는데, 아직도 그쪽은 몇 시인지 먼저 셌다.	I woke up this morning and still worked out what time it was over there first.	朝、目が覚めて、今でも真っ先に向こうの時刻を数えた。	Al despertar esta mañana, todavía calculé primero qué hora sería allí.
+아직 어둡다. 화면을 켜면 이불 안쪽만 밝아진다.	It’s still dark. When I turn on the screen, the light reaches only the inside of the covers.	まだ暗い。画面をつけると、布団の中だけが明るくなる。	Sigue oscuro. Al encender la pantalla, solo se ilumina el interior de la manta.
+창 너머 말뚝에 앉아 모래를 털던 서윤이 신발이 생각났다.	I remembered Seoyun sitting on the post beyond the window, shaking sand out of her shoes.	窓の向こうの杭に座って、靴の砂を払っていたソユンを思い出した。	Recordé a Seoyun sentada en el poste al otro lado de la ventana, sacudiendo la arena de sus zapatos.
+그날도 내가 제일 먼저 깼다.	I was the first to wake up that day, too.	あの日も僕が一番先に起きた。	Aquel día también fui el primero en despertarme.
+보내고 나니 화면에 네 이름이 그대로 남았다. 내가 먼저 부를 수 있는 이름이었다.	After I sent it, your name stayed on the screen. It was a name I could call out first.	送ったあとも、画面には君の名前が残っていた。僕のほうから呼べる名前だった。	Después de enviarlo, tu nombre se quedó en la pantalla. Era un nombre que yo podía pronunciar primero.
+그때 서윤이 자리는 창가 쪽이었다.	Seoyun sat by the window back then.	あのとき、ソユンの席は窓側だった。	Aquel día Seoyun se sentó junto a la ventana.
+예전 같으면 퇴근할 시간이다.	Back then, I’d be getting off work about now.	昔なら、そろそろ仕事が終わる時間だ。	Antes, a estas horas habría terminado mi turno.
+멀리까지 가 놓고 문턱에서 한참 서 있었다.	I’d come all that way and stood on the threshold for the longest time.	あんなに遠くまで行って、敷居の前でずいぶん長く立っていた。	Después de ir tan lejos, me quedé un buen rato en el umbral.
+이번 여행 · 3일차	This trip · Day 3	今回の旅 · 3日目	Este viaje · Día 3
+서윤이 아빠, 이번 달 돈은 아직이야?	Seoyun’s dad, have you sent this month’s money yet?	ソユンのお父さん、今月の分はまだ？	Oye, ¿ya mandaste el dinero de este mes?
+송금 날짜는 금방 적었다. 애들한테 안부를 묻는 말은 그만큼 쉽지 않았다.	It was easy to type the date of the transfer. Asking how the kids were wasn’t as easy.	振込日はすぐに打てた。子どもたちの様子を聞く言葉は、そう簡単には出てこなかった。	Escribí enseguida la fecha de la transferencia. Preguntar cómo estaban los niños me costó más.
+자동이체 전에 잔액 맞춰야 돼. 언제 보낼지만 알려 줘.	I need enough in the account before the direct debit. Just tell me when you’ll send it.	引き落としまでに残高を合わせないと。いつ送るかだけ教えて。	Necesito saldo antes de que pasen el recibo. Solo dime cuándo lo vas a mandar.
+금요일에 맞출게. 서윤이 요즘 몇 시쯤 집에 와?	I’ll make sure it’s there by Friday. What time does Seoyun get home these days?	金曜までに入れる。ソユンは最近、何時ごろ帰ってくる？	Me aseguraré de que llegue el viernes. ¿A qué hora vuelve Seoyun a casa últimamente?
+학원 있는 날은 아홉 시 넘어. 전화할 거면 시간 먼저 말해 줘.	After nine when she has tutoring. If you’re going to call, tell me what time first.	塾の日は九時過ぎ。電話するなら先に時間を教えて。	Después de las nueve los días que tiene clase de apoyo. Si vas a llamar, avisa primero de la hora.
+아까 타이머 맞춘 사진. 당신도 잘 나왔네.	The picture we took with the timer earlier. You look good in it too.	さっきタイマーで撮った写真。あなたもよく写ってるよ。	La foto de antes, la del temporizador. Tú también saliste bien.
+막내 옷 갈아입혀야겠네. 국 다 흘렸어.	We’ll need to change the little one’s shirt. Soup all over it.	下の子、着替えさせなきゃな。スープを全部こぼした。	Habrá que cambiarle la ropa al peque. Se ha echado toda la sopa encima.
+그냥 둬. 빨래는 내가 돌릴게. 당신은 그 국부터 먹고.	Leave it. I’ll do the laundry. You eat your soup first.	そのままでいいよ。洗濯は私がするから。あなたは先にスープを食べて。	Déjalo. Yo pongo la lavadora. Tú tómate la sopa primero.
+도착했어. 애들 등록금은 금요일까지 내야 돼.	We made it. The kids’ school fees are due Friday.	着いたよ。子どもたちの学費は金曜までに払わないと。	Ya llegamos. Hay que pagar la matrícula de los niños antes del viernes.
+이번 주 야간 근무 넣었어. 금요일 전에 보낼게.	I picked up a night shift this week. I’ll send it before Friday.	今週は夜勤を入れた。金曜までに送るよ。	He cogido un turno de noche esta semana. Lo mando antes del viernes.
+짐은 얼추 풀었어. 컵도 하나도 안 깨졌어.	Mostly unpacked. None of the mugs broke.	荷ほどきはだいたい終わった。カップも一つも割れてなかったよ。	Ya casi hemos deshecho las maletas. No se rompió ninguna taza.
+파란 줄 있는 컵은 거기 둬. 애들 쓰게.	Keep the mug with the blue stripe over there. Let the kids use it.	青い線の入ったカップはそっちに置いて。子どもたちに使わせて。	Deja ahí la taza de la raya azul. Que la usen los niños.
+돈 들어왔어. 애들 책상 샀어.	The money came in. I bought the kids desks.	入金されたよ。子どもたちの机を買った。	Ya llegó el dinero. Les compré escritorios a los niños.
+서윤이는 창 쪽이 좋대?	Does Seoyun want hers by the window?	ソユンは窓側がいいって？	¿Seoyun quiere el suyo junto a la ventana?
+응. 막내는 서랍 많은 걸로.	Yeah. The little one wanted more drawers.	うん。下の子は引き出しが多いのにした。	Sí. El peque quería más cajones.
+이번 여름에 올 거야? 표 끊었으면 날짜 보내줘.	Are you coming this summer? Send me the dates if you’ve booked a flight.	今年の夏は来るの？ 航空券を取ったなら日程を送って。	¿Vas a venir este verano? Si ya compraste el billete, mándame las fechas.
+이번 여름은 어려울 것 같아. 다음 달 생활비는 먼저 보낼게.	I don’t think I can this summer. I’ll send next month’s living expenses early.	この夏は難しそうだ。来月の生活費は先に送るよ。	Creo que este verano no voy a poder. Enviaré antes el dinero del mes que viene.
+그럼 애들한텐 얘기 안 할게. 학교 일정만 정하면 돼.	Then I won’t tell the kids. I only need to sort out their school schedule.	じゃあ子どもたちには言わないでおく。学校の予定だけ決めればいいから。	Entonces no se lo diré a los niños. Solo me queda cuadrar el horario del colegio.
+이번 달은 교재비도 같이 넣어 줘.	Could you include the cost of schoolbooks this month?	今月は教材費も一緒に入れてね。	Este mes incluye también lo de los libros de texto.
+오늘 교대라 새벽에 끝나. 퇴근할 때 보낼게.	I’m on shift tonight, so I’ll finish before dawn. I’ll send it on my way home.	今日は交代勤務で、明け方に終わる。帰るときに送るよ。	Hoy tengo turno y salgo de madrugada. Lo mando de camino a casa.
+알았어. 보냈으면 내일 확인할게.	Okay. Let me know when you send it and I’ll check tomorrow.	分かった。送ったら明日確認するね。	Vale. Cuando lo mandes, mañana lo compruebo.
+그래서 올해도 못 오는 거야? 들를 거면 날짜 먼저 알려줘.	So you can’t make it this year either? If you’re coming by, tell me the dates first.	それで今年も来られないの？ 寄るなら先に日程を教えて。	Entonces, ¿este año tampoco vienes? Si vas a pasar, dime antes cuándo.
+이번엔 가. 표 끊었어. 애들한텐 도착해서 얘기할게.	This time I’m coming. I booked the flight. I’ll tell the kids when I get there.	今度は行くよ。航空券を取った。子どもたちには着いてから言う。	Esta vez sí voy. Ya compré el billete. Se lo diré a los niños cuando llegue.
+그땐 표 사진을 보내면, 이번엔 정말 간다는 말이 될 줄 알았다.	I thought a picture of the ticket would say that this time I really was coming.	あのときは航空券の写真を送れば、今度こそ本当に行くと伝わると思った。	Pensé que una foto del billete bastaría para decir que esta vez sí iba en serio.
+집에 바로 오지 말고 공항에서 연락해. 애들 몇 시에 끝나는지 봐야 돼.	Don’t come straight to the house. Call me from the airport. I have to check when the kids finish.	家に直接来ないで、空港から連絡して。子どもたちが何時に終わるか確認するから。	No vengas directamente a casa. Llámame desde el aeropuerto. Tengo que ver a qué hora salen los niños.
+막내 운동화 아직 220 신어? 사진 보니까 뒤축 다 닳았던데.	Does the little one still wear a 220? The heels looked worn out in the picture.	下の子のスニーカー、まだ22センチ？ 写真だとかかとがすり減ってた。	¿El peque sigue calzando 220? En la foto tenía los talones de las zapatillas gastados.
+이제 225. 운동화는 흰 거 아니면 안 신더라.	225 now. These days only white sneakers will do.	今は22.5。スニーカーは白じゃないと履かないみたい。	Ahora 225. Últimamente no se pone zapatillas que no sean blancas.
+동네에 도착했어. 잠깐 얼굴만 보고 갈게.	I’m in the neighborhood. I’ll just see them for a minute and go.	近くに着いた。少しだけ顔を見て帰るよ。	Ya estoy en el barrio. Solo quiero verlos un momento y me voy.
+복도 끝까지 가 놓고도 초인종을 누르기까지 한참 걸렸다.	Even after I got to the end of the hall, it took me a long time to ring the bell.	廊下の突き当たりまで行ってからも、呼び鈴を鳴らすまでしばらくかかった。	Aunque ya estaba al fondo del pasillo, tardé un buen rato en tocar el timbre.
+복도 끝집 맞지? 초인종 누르기 전에 연락해.	It’s the last door down the hall, right? Let me know before I ring.	廊下の突き当たりの部屋で合ってる？ 呼び鈴を鳴らす前に連絡して。	Es la última puerta del pasillo, ¿verdad? Dime algo antes de que toque.
+지금 문 앞이야? 애들 있는 데서 얘기하지 마.	Are you outside the door? Don’t talk about it in front of the kids.	今、ドアの前にいるの？ 子どもたちの前でその話はしないで。	¿Estás en la puerta? No hables de esto delante de los niños.
+아까 애들이 그 사람 아빠라고 부른 거. 언제부터 그랬어?	Earlier, when the kids called him Dad. When did that start?	さっき子どもたちがあの人をパパって呼んだこと。いつからだ？	Antes, cuando los niños lo llamaron papá. ¿Desde cuándo lo hacen?
+작년부터 만났어. 애들이 그렇게 부르는 거 알고 있었고. 오기 전에 말했어야 했어.	We’ve been seeing each other since last year. I knew the kids called him that. I should have told you before you came.	去年から付き合ってた。子どもたちがそう呼んでるのも知ってた。来る前に言うべきだった。	Salimos desde el año pasado. Sabía que los niños lo llamaban así. Debí decírtelo antes de que vinieras.
+귀국편을 내일 걸로 바꿨어. 애들한텐 내가 화나서 간 거라고 하지 마.	I changed my flight back to tomorrow. Don’t tell the kids I left because I was angry.	帰りの便を明日に変えた。怒って帰ったとは子どもたちに言わないでくれ。	He cambiado el vuelo de vuelta para mañana. No les digas a los niños que me fui enfadado.
+알았어. 신발은 막내한테 줄게.	Okay. I’ll give the little one the shoes.	分かった。靴は下の子に渡すね。	De acuerdo. Le daré las zapatillas al peque.
+서윤아, 생일 축하해.	Happy birthday, Seoyun.	ソユン、誕生日おめでとう。	Feliz cumpleaños, Seoyun.
+감사해요, 아빠.	Thank you, Dad.	ありがとう、パパ。	Gracias, papá.
+아빠 생신 축하드려요.	Happy birthday, Dad.	パパ、お誕生日おめでとう。	Feliz cumpleaños, papá.
+고마워, 서윤아.	Thanks, Seoyun.	ありがとう、ソユン。	Gracias, Seoyun.
+엄마한테 들었어. 전학은 언제 가?	Your mom told me. When do you start at the new school?	ママから聞いたよ。転校はいつ？	Me lo contó mamá. ¿Cuándo empiezas en el nuevo colegio?
+다음 주 월요일이요.	Next Monday.	来週の月曜です。	El próximo lunes.
+그래. 필요한 거 있으면 말해.	Okay. Let me know if you need anything.	そうか。何か必要なら言って。	Vale. Avísame si necesitas algo.
+감사해요.	Thank you.	ありがとう。	Gracias.
+엄마한테 시험 끝났다고 들었어. 고생 많았어.	Your mom said you finished your exams. Well done.	ママから試験が終わったって聞いたよ。よく頑張ったな。	Mamá me dijo que acabaste los exámenes. Buen trabajo.
+네. 이제 방학이에요.	Yes. I’m on break now.	はい。もう休みです。	Sí. Ya estoy de vacaciones.
+이번 여행 · 2일차	This trip · Day 2	今回の旅 · 2日目	Este viaje · Día 2
+아빠, 지금 통화돼요?	Dad, can you talk now?	パパ、今電話できる？	Papá, ¿puedes hablar ahora?
+통화할 수 있냐고 먼저 물었다. 예전엔 그냥 전화를 걸었는데.	She asked if we could talk first. She used to just call.	電話できるか先に聞いてきた。前はそのままかけてきたのに。	Primero preguntó si podía hablar. Antes se limitaba a llamar.
+급한 건 아니에요. 시간 되실 때요.	It’s not urgent. Whenever you have time.	急ぎじゃないです。時間があるときで。	No es urgente. Cuando tengas un rato.
+일요일 아침	Sunday morning	日曜の朝	Domingo por la mañana
+금 간 컵은 늘 내 앞에 있었다.	The cracked mug was always in front of me.	ひびの入ったカップはいつも僕の前にあった。	La taza agrietada siempre estaba delante de mí.
+바닷가에서	By the water	水辺にて	Junto al agua
+…내 가족.	…My family.	……僕の家族。	…Mi familia.
+저녁 식탁	Dinner table	夕食の食卓	La mesa de la cena
+서윤이는 만두피부터 떼어 먹었다.	Seoyun always peeled the dumpling wrappers off first.	ソユンは餃子の皮からはがして食べた。	Seoyun se comía primero la masa de las empanadillas.
+이사하고 첫 아침	First morning after the move	引っ越して最初の朝	Primera mañana tras la mudanza
+저 컵도 같이 가져갔었구나.	So they took that mug with them, too.	あのカップも持っていったんだな。	Así que también se llevaron aquella taza.
+야간근무 중에	On the night shift	夜勤中	En el turno de noche
+이 시간이면 애들은 학교 갈 준비를 했다.	At this hour the kids would be getting ready for school.	この時間、子どもたちは学校へ行く支度をしていた。	A estas horas, los niños se preparaban para ir al colegio.
+현관 앞에서	Outside the door	玄関の前で	Ante la puerta
+내 신발은 문밖에 그대로였다.	My shoes were still outside the door.	僕の靴はドアの外に置いたままだった。	Mis zapatos seguían fuera, junto a la puerta.
+떠나던 날 아침	The morning they left	出発した日の朝	La mañana en que se fueron
+종이배는 챙겼는지 물어보지 못했다.	I never got to ask if they packed the paper boat.	紙の舟を持っていったか、聞けなかった。	No llegué a preguntar si se habían llevado el barquito de papel.
+전자 항공권	Electronic flight ticket	電子航空券	Billete de avión electrónico
+예약 변경 확인	Booking change confirmation	予約変更の確認	Confirmación del cambio de reserva
+숙소 예약 확인	Cabin booking confirmation	宿の予約確認	Confirmación de la reserva de la cabaña
+같은 방으로 했어요. 그 말은 전화로 몇 번이고 했다.	The same room, please. I said it over and over on the phone.	同じ部屋でお願いします。電話で何度もそう言った。	La misma habitación, por favor. Lo repetí varias veces por teléfono.
+이번 여행 · 7일차	This trip · Day 7	今回の旅 · 7日目	Este viaje · Día 7
+아빠, 저번에 통화하자고 한 건 물어보고 싶은 게 있어서였어요.\n엄마한테 그날 집에 오셨다고 들었어요. 저는 아빠가 오시는 줄 몰랐어요.\n혹시 저 때문에 그냥 가신 거예요?	Dad, when I asked if we could talk, there was something I wanted to ask you.\nMom told me you came to the house that day. I didn’t know you were coming.\nDid you leave because of me?	パパ、この前電話できるか聞いたのは、聞きたいことがあったからです。\nあの日、うちに来たってママから聞きました。パパが来るって知らなかった。\nもしかして、私のせいでそのまま帰ったんですか？	Papá, cuando te pregunté si podíamos hablar, era porque quería preguntarte algo.\nMamá me dijo que aquel día viniste a casa. Yo no sabía que venías.\n¿Te fuiste por mi culpa?
+내가 돌아간 이유를 여태 자기한테서 찾고 있었구나.	All this time, she’d been looking for the reason I left in herself.	僕が帰った理由を、あの子はずっと自分の中に探していたんだ。	Todo este tiempo había creído que el motivo de mi marcha estaba en ella.
+오늘	Today	今日	Hoy
+아니야, 서윤아. 네 잘못은 하나도 없어.\n아빠가 가기 전에 너한테 먼저 말했어야 했어.\n다음엔 내가 먼저 전화할게. 네가 편한 시간에.	No, Seoyun. None of it was your fault.\nI should have told you before I came.\nNext time, I’ll be the one to call. Whenever it’s good for you.	違うよ、ソユン。君は何も悪くない。\n行く前にパパが先に君に話しておくべきだった。\n今度はパパから電話するよ。君の都合のいいときに。	No, Seoyun. Tú no tuviste la culpa de nada.\nDebí avisarte antes de ir.\nLa próxima vez te llamaré yo. Cuando a ti te venga bien.
+창가	Window	窓辺	Ventana
+물가	Shore	水辺	Orilla
+식탁	Dining table	食卓	Mesa
+선착장	Dock	桟橋	Embarcadero
+침대	Bed	ベッド	Cama
+유리 한 장 너머라 물소리가 낮게 들린다.\n처음 묵었을 때도 아침엔 꼭 이 창부터 봤다.\n식탁 의자는 그때랑 같은 방향으로 놓여 있다.	Through a single pane of glass, the water sounds hushed.\nThe first time we stayed here, I always looked out this window first thing in the morning.\nThe dining chairs still face the same way.	ガラス一枚を隔てると、水の音がかすかに聞こえる。\n初めて泊まったときも、朝は必ずこの窓を最初に見た。\n食卓の椅子はあのときと同じ向きだ。	A través del cristal, el agua suena amortiguada.\nLa primera vez que nos alojamos aquí, siempre miraba primero por esta ventana al despertar.\nLas sillas de la mesa siguen colocadas igual.
+이쪽 창에서는 물가에 걸친 판자 끝까지 보인다.\n해가 높아지자 물에 비쳤던 방 안 불빛이 하나씩 사라졌다.\n컵을 들고 한참 서 있었다. 물은 아직 따뜻했다.	From this window I can see the end of the plank that stretches out over the shore.\nAs the sun rose, the reflections of the room lights vanished from the water one by one.\nI stood there with my mug for a while. The water in it was still warm.	こっちの窓からは水辺に渡した板の先まで見える。\n日が高くなると、水に映っていた部屋の明かりが一つずつ消えた。\nカップを手に、しばらく立っていた。中の水はまだ温かかった。	Desde esta ventana veo hasta el final de la tabla que se adentra en el agua.\nAl subir el sol, las luces de la habitación desaparecieron del agua una a una.\nMe quedé allí un rato con la taza en la mano. El agua seguía tibia.
+창 앞에 서면 신호가 한 칸 더 잡힌다.\n예전엔 아이들 쪽이 저녁인 시간만 골라 전화를 걸었다.\n요즘은 그 시간에도 뭐라고 말을 걸지부터 생각한다.	I get one more bar of signal by the window.\nI used to wait until evening where the kids were before calling.\nThese days, even then, I start by wondering what I’d say.	窓の前に立つと電波が一本増える。\n前は子どもたちのいる場所が夜になる時間を選んで電話した。\n今はその時間になっても、最初に何と言えばいいか考えてしまう。	Junto a la ventana gano una raya de cobertura.\nAntes esperaba a que allí fuera de noche para llamar a los niños.\nÚltimamente, incluso a esa hora, primero pienso qué podría decirles.
+컵은 선반에 네 개가 있었다. 하나만 꺼냈다.\n떨어뜨려도 소리가 크게 나지 않을 것 같은, 두꺼운 컵이다.\n정작 집에서 쓰던 건 가장자리부터 금이 갔었다.	There were four mugs on the shelf. I took out one.\nIt’s thick enough that I imagine it wouldn’t make much noise if I dropped it.\nThe one I used at home started cracking at the rim.	棚にカップが四つあった。一つだけ出した。\n落としても大きな音はしなさそうな、分厚いカップだ。\n家で使っていたものは、縁からひびが入った。	Había cuatro tazas en el estante. Solo saqué una.\nEs tan gruesa que, si se me cayera, diría que apenas haría ruido.\nLa que usaba en casa empezó a agrietarse por el borde.
+서윤이는 창 바로 앞에 앉았다. 물 위로 새가 지나가면 말을 하다 말고 고개를 돌렸다.\n만두 하나를 남겨 두면 나중에 가져가겠지 싶었다. 밤에 와 보니 접시는 비어 있었다.\n그때는 애들 입에 뭐라도 들어가면 그것만으로 저녁이 잘 끝난 줄 알았다.	Seoyun sat right by the window. When a bird flew over the water, she’d stop mid-sentence and turn her head.\nI left a dumpling, thinking she might take it later. When I came back that night, the plate was empty.\nBack then, if the kids got something to eat, I figured dinner had gone well.	ソユンは窓のすぐ前に座った。鳥が水の上を通ると、話の途中でも顔を向けた。\nあとで食べるだろうと思って餃子を一つ残した。夜に戻ると皿は空だった。\nあの頃は、子どもたちが何か食べてくれれば、それで夕食はうまくいったと思っていた。	Seoyun se sentaba justo junto a la ventana. Si un pájaro cruzaba el agua, se interrumpía a mitad de frase para mirarlo.\nDejé una empanadilla por si se la comía más tarde. Cuando volví por la noche, el plato estaba vacío.\nPor entonces, si los niños comían algo, yo ya daba la cena por buena.
+사진을 찍어 달라고 한 건 막내였다. 물이 뒤로 나오게 찍어 달랬다.\n나는 바람막이를 받아 들고 옆으로 비켰다. 서윤이가 손으로 이리 오라는 시늉을 했다.\n저쪽 말뚝에 앉아 신발을 털 때까지도, 한동안 여기 못 돌아올 줄은 몰랐다.	The little one asked for a photo, with the water in the background.\nI took the windbreaker and stepped aside. Seoyun waved me over.\nEven as she sat on that post shaking out her shoes, I had no idea we wouldn’t be back for a long time.	写真を撮ってと言ったのは下の子だった。後ろに水が写るように頼まれた。\n僕は上着を受け取って脇に寄った。ソユンがこっちへおいでと手招きした。\nあの杭に座って靴の砂を払う頃まで、しばらくここに戻れないとは思ってもいなかった。	El peque pidió una foto con el agua al fondo.\nCogí el cortavientos y me aparté. Seoyun me hizo señas para que volviera.\nIncluso cuando se sentó en aquel poste a sacudirse los zapatos, yo no imaginaba que tardaríamos tanto en volver.
+달이 바뀌면 송금할 날짜부터 센다.\n그게 늦은 적은 손에 꼽는데, 애들 학교 행사는 지나고 나서야 알 때가 많았다.\n오늘은 먼저 안부가 궁금했다.	When a new month starts, I count the days until I need to send the money.\nI could count on one hand the times I was late. I often heard about the kids’ school events after they were over.\nToday, the first thing I wanted to know was how they were.	月が変わると、まず振込日までの日数を数える。\n遅れたことは指で数えられるほどだけど、子どもたちの学校行事は終わってから知ることが多かった。\n今日はまず、元気かどうかが気になった。	Al empezar el mes, lo primero que hago es contar los días hasta la transferencia.\nLos retrasos se cuentan con los dedos de una mano. De los actos del colegio solía enterarme cuando ya habían pasado.\nHoy, lo primero que quería saber era cómo estaban.
+등록금 낼 날이 금요일이라, 수요일 밤에 한 번 더 들어갔다.\n첫차에서 송금 화면을 열었다. 금액보다 받는 사람 이름부터 확인했다.\n아침에 찍은 사진이 왔다. 파란 줄 컵은 아이들 사이에 놓여 있었다.	The school fees were due Friday, so I went in for an extra shift on Wednesday night.\nOn the first train, I opened the transfer screen. I checked the recipient’s name before the amount.\nA photo from that morning came through. The blue-striped mug was between the kids.	学費の支払いが金曜だったから、水曜の夜にもう一度出勤した。\n始発で振込画面を開いた。金額より先に受取人の名前を確かめた。\n朝撮った写真が届いた。青い線のカップは子どもたちの間にあった。	Como la matrícula vencía el viernes, hice otro turno el miércoles por la noche.\nEn el primer tren abrí la pantalla de la transferencia. Comprobé el nombre del destinatario antes que el importe.\nMe llegó una foto de esa mañana. La taza de la raya azul estaba entre los niños.
+서윤이가 전학 가던 날 날씨를 찾아봤다. 무슨 옷을 입고 갈지 궁금했다.\n첫날 어땠냐고 쓰고는 지웠다. 내가 묻는 게 어색한 일이 된 줄도 그때 알았다.\n창에 비친 내 손은 그때도, 오늘도, 전화기를 들고 있었다.	I looked up the weather on Seoyun’s first day at her new school. I wondered what she’d wear.\nI typed a message asking how it went, then deleted it. That was when I realized how awkward it had become for me to ask.\nMy hand in the window’s reflection held the phone then, just as it does now.	ソユンが転校した日の天気を調べた。どんな服で行くのか気になった。\n初日はどうだったかと打って、消した。もう僕が聞くのは不自然になっていたんだと、そのとき気づいた。\n窓に映った僕の手は、あのときも今日も、電話を握っている。	Busqué qué tiempo hacía el día en que Seoyun cambió de colegio. Me pregunté qué ropa llevaría.\nEscribí para preguntarle cómo le había ido y luego borré el mensaje. Entonces me di cuenta de lo raro que se había vuelto que yo preguntara.\nMi mano, reflejada en el cristal, sostenía el móvil entonces igual que hoy.
+애들이 살던 곳은 여기보다 해가 늦게 떴다.\n잠들기 전이면 거기는 막 학교에서 돌아올 때였다.\n그 시간에 통화하자고 잡아 둔 알람을 한참 뒤에야 껐다.	The sun rose later where the kids lived.\nBy the time I went to bed, they’d just be getting home from school.\nIt took me a long time to turn off the alarm I’d set to call them at that hour.	子どもたちの住む場所は、ここより日が昇るのが遅かった。\n僕が寝る頃、向こうはちょうど学校から帰る時間だった。\nその時間に電話しようとかけていたアラームを、ずいぶん経ってから止めた。	Donde vivían los niños, el sol salía más tarde que aquí.\nCuando me acostaba, ellos acababan de volver del colegio.\nTardé mucho en desactivar la alarma que había puesto para llamarlos a esa hora.
+휴게실 창은 이만한 크기였는데, 밤에는 내 얼굴밖에 안 보였다.\n창 아래 전자레인지가 돌아가는 동안 애들 사진을 확대해 봤다.\n서윤이가 머리를 자른 것도 사진이 와서야 알았다. 왜 잘랐냐고는 묻지 않았다.	The break room window was about this size, but at night all I saw was my face.\nWhile the microwave ran beneath the window, I zoomed in on photos of the kids.\nI didn’t know Seoyun had cut her hair until I got a photo. I never asked why she’d cut it.	休憩室の窓もこれくらいだったけど、夜は自分の顔しか見えなかった。\n窓の下の電子レンジが回る間、子どもたちの写真を拡大して見た。\nソユンが髪を切ったことも、写真が届いて知った。どうして切ったのかは聞かなかった。	La ventana de la sala de descanso era más o menos así, pero de noche solo veía mi cara.\nMientras giraba el microondas bajo la ventana, ampliaba las fotos de los niños.\nSupe que Seoyun se había cortado el pelo cuando llegó una foto. No le pregunté por qué.
+처음엔 방학 때 가겠다고 했다. 그다음엔 항공권이 비싸서, 그다음엔 야간조에 빠질 사람이 없어서 미뤘다.\n네 번째 여름이 지나고 처음으로 휴가를 먼저 냈다. 표를 사고 나서야 갈 수 있다고 말했다.\n도착 시간은 일부러 말해 주지 않았다. 애들한테는 내가 직접 보이고 싶었다.	First I said I’d come during the school break. Then the flights were expensive, then there was nobody to cover the night shift.\nAfter the fourth summer, I finally asked for leave first. I only said I could come once I had the ticket.\nI left out my arrival time on purpose. I wanted the kids to see me in person.	最初は休みの間に行くと言った。次は航空券が高くて、その次は夜勤を代われる人がいなくて延ばした。\n四度目の夏が過ぎて、初めて先に休みを取った。券を買ってから、行けると伝えた。\n到着時刻はわざと知らせなかった。子どもたちに直接会いたかった。	Primero dije que iría en vacaciones. Luego lo pospuse porque los vuelos eran caros y después porque nadie podía cubrir el turno de noche.\nTras el cuarto verano, por fin pedí vacaciones primero. Solo dije que podía ir cuando tuve el billete.\nNo dije a propósito a qué hora llegaba. Quería que los niños me vieran en persona.
+돌아오는 표를 바꾸고 나니 하루가 남았다.\n공항에 가기엔 이르고, 애들 집에 두 번 찾아가기엔 너무 늦은 시간이었다.\n컵이나 살까 하고 상점을 한 바퀴 돌았다. 아무것도 사지 않았다.	After I changed my return flight, I had a day to spare.\nToo early for the airport. Too late to go to the kids’ house a second time.\nI went around the shops thinking I might buy a mug. I bought nothing.	帰りの便を変えたら、一日余った。\n空港へ行くには早く、子どもたちの家にもう一度行くには遅すぎた。\nカップでも買おうかと店を一回りした。何も買わなかった。	Al cambiar el vuelo de vuelta, me sobró un día.\nEra pronto para ir al aeropuerto y demasiado tarde para volver a casa de los niños.\nDi una vuelta por las tiendas pensando en comprar una taza. No compré nada.
+문이 조금 열려 있었고 안에서 밥 먹는 소리가 났다.\n서윤이가 아빠라고 했다. 나는 알아보고 부른 줄 알고 대답할 뻔했다.\n다른 사람이 웃으며 그쪽으로 갔다. 그 뒤에야 문을 두드렸다.	The door was ajar and I could hear people eating inside.\nSeoyun said Dad. I almost answered, thinking she’d seen me.\nSomeone else laughed and walked over to her. Only then did I knock.	ドアが少し開いていて、中から食事の音がした。\nソユンがパパと言った。僕に気づいて呼んだのかと思って、返事をしかけた。\n別の人が笑ってそっちへ行った。それから僕はドアをノックした。	La puerta estaba entreabierta y se oía a gente comiendo dentro.\nSeoyun dijo «papá». Casi contesté, pensando que me había visto.\nOtro hombre se rio y se acercó a ella. Solo entonces llamé a la puerta.
+탁자 위에 그 컵은 없었다. 어디 있냐고 물어볼 만한 분위기도 아니었다.\n막내한테는 운동화를 가져갔다. 사이즈가 맞을지 몰라 영수증을 상자 안에 넣었다.\n다시 챙겨 나온 건 내 가방뿐이었다.	That mug wasn’t on the table. It didn’t feel like the right time to ask where it was.\nI brought sneakers for the little one. I put the receipt inside the box in case they didn’t fit.\nAll I took with me when I left was my bag.	テーブルの上にあのカップはなかった。どこにあるか聞ける雰囲気でもなかった。\n下の子にはスニーカーを持っていった。サイズが合わないかもしれないから、箱にレシートを入れた。\n帰るときに持ち出したのは、自分のかばんだけだった。	La taza no estaba en la mesa. Tampoco parecía el momento de preguntar dónde estaba.\nAl peque le llevé unas zapatillas. Dejé el recibo en la caja por si no le quedaban bien.\nAl salir solo me llevé mi bolsa.
+돌아온 날 밤, 누구한테도 아이들 집에 다녀왔다고 말하지 않았다.\n서윤이는 왜 아무 말이 없을까 생각했다. 나는 한 줄도 보내지 않았으면서.\n이 방에 와서도 며칠은 휴대폰을 엎어 뒀다.	The night I got back, I didn’t tell anyone I’d been to the kids’ house.\nI wondered why Seoyun hadn’t said anything. I hadn’t sent her a single line myself.\nEven here, I left my phone facedown for a few days.	帰った夜、子どもたちの家に行ってきたとは誰にも言わなかった。\nソユンはどうして何も言わないんだろうと考えた。僕だって一行も送っていないのに。\nこの部屋に来てからも、何日かスマホを伏せたままにした。	La noche que volví, no le conté a nadie que había pasado por casa de los niños.\nMe pregunté por qué Seoyun no decía nada. Yo tampoco le había escrito una sola línea.\nIncluso después de llegar aquí dejé el móvil boca abajo unos días.
+네 사람이 여기서 마지막으로 잔 날, 막내는 바닥에서 자겠다고 이불을 끌어 내렸다.\n아침에 내가 제일 먼저 일어났다. 두 아이 가방부터 문 옆에 내놨다.\n그때는 몇 달만 지나면 다시 이 방에 들어올 줄 알았다.	The last night all four of us slept here, the little one pulled the covers down to sleep on the floor.\nI was the first to get up in the morning. I put both kids’ bags by the door.\nAt the time I thought we’d be back in this room in a few months.	四人でここに泊まった最後の夜、下の子は床で寝ると言って布団を引きずり下ろした。\n朝は僕が一番先に起きた。二人のかばんを先にドアの横に出した。\nあのときは、数か月もすればまたこの部屋に戻ると思っていた。	La última noche que dormimos aquí los cuatro, el peque arrastró la manta al suelo para dormir allí.\nPor la mañana fui el primero en levantarme. Dejé las bolsas de los dos niños al lado de la puerta.\nEntonces pensaba que en unos meses volveríamos a esta habitación.
+전화기를 식탁에 올려놓으니 창 쪽 자리가 비어 있는 게 보인다.\n서윤이가 저기 앉아 있으면 쉬운 말부터 할 수 있었을 텐데.\n해야 할 말을 한꺼번에 고르느라 첫마디를 자꾸 놓쳤다.	When I put my phone on the table, I notice the empty seat by the window.\nIf Seoyun were sitting there, I could start with something simple.\nTrying to find all the words at once, I keep losing the first one.	スマホを食卓に置くと、窓側の席が空いているのが見える。\nあそこにソユンが座っていれば、何でもない話から始められたのに。\n言うべきことを一度に選ぼうとして、いつも最初の一言を逃してしまう。	Al dejar el móvil en la mesa, veo que la silla junto a la ventana está vacía.\nSi Seoyun estuviera sentada allí, podría empezar por algo sencillo.\nDe tanto buscar todas las palabras a la vez, siempre pierdo la primera.
+아침엔 유리에 내 얼굴이 비친다.\n해가 기울면 식탁 끝이 먼저 어두워진다.\n오늘은 그게 다 가실 때까지 여기서 보고 싶다.	In the morning my face is reflected in the glass.\nAs the sun goes down, the far end of the table darkens first.\nToday I want to stay here until the light is all gone.	朝はガラスに自分の顔が映る。\n日が傾くと、食卓の端から暗くなる。\n今日は光がすっかり消えるまで、ここで見ていたい。	Por la mañana veo mi cara reflejada en el cristal.\nCuando baja el sol, el extremo de la mesa se oscurece primero.\nHoy quiero quedarme aquí mirando hasta que se vaya toda la luz.
+달걀	Eggs	卵	Huevos
+토요일엔 여섯 알 삶기. 막내는 두 개. 서윤이는 흰자만.\n오늘은 서윤이가 노른자까지 먹었다. 다음 주엔 그냥 물어보고 할 것.	Boil six eggs on Saturdays. Two for the little one. Just whites for Seoyun.\nToday Seoyun ate the yolk too. Next week, just ask her first.	土曜は卵を六つゆでる。下の子は二つ。ソユンは白身だけ。\n今日はソユンが黄身も食べた。来週は先に聞くこと。	Hervir seis huevos los sábados. Dos para el peque. Seoyun solo quiere las claras.\nHoy Seoyun también se comió la yema. La semana que viene, preguntarle primero.
+빨래	Laundry	洗濯	Colada
+세탁기 돌렸는데 남색 양말 한 짝이 또 나왔다.\n서윤이 가방 옆 주머니에 넣어 준 게 다른 쪽이었나 보다. 서랍에 넣어 둠.	Ran the washer and found another lone navy sock.\nI must have put the other one in the side pocket of Seoyun’s bag. Put this one in the drawer.	洗濯したら、紺の靴下がまた片方だけ出てきた。\nソユンのかばんの横ポケットに入れたのはもう片方だったみたい。引き出しに入れた。	Puse la lavadora y volvió a salir un calcetín azul marino suelto.\nDebí de meter el otro en el bolsillo lateral de la mochila de Seoyun. Lo guardé en el cajón.
+주차비	Parking fee	駐車料金	Aparcamiento
+공항 주차 51분. 영수증은 차 문에.\n돌아오는 길에 뒷좌석 안전벨트 부딪히는 소리가 났다. 애들 탈 때엔 안 나던 소리.	Airport parking, 51 minutes. Receipt in the car door.\nOn the way back, the rear seat belt kept knocking against something. It never made that sound when the kids were in the car.	空港の駐車場、51分。レシートは車のドア。\n帰りに後部座席のベルトがぶつかる音がした。子どもたちが乗っているときはしなかった音。	Aparcamiento del aeropuerto, 51 minutos. Recibo en la puerta del coche.\nDe vuelta sonaba el cinturón trasero dando golpes. Con los niños en el coche no hacía ese ruido.
+금요일	Friday	金曜日	Viernes
+새벽 교대하고 은행 앱부터 켰다. 금요일 맞춰 보냈는데 거긴 아직 목요일이었다.\n저녁에 왔다고 문자가 왔다. 애들은 잤다고 했다.	Opened the bank app as soon as the early shift changed over. Sent it by Friday, but it was still Thursday there.\nA message came that evening saying it had arrived. The kids were asleep.	明け方の交代のあと、まず銀行アプリを開いた。金曜に間に合わせたけど、向こうはまだ木曜だった。\n夕方に届いたと連絡が来た。子どもたちはもう寝ていたそうだ。	Nada más acabar el relevo de madrugada, abrí la aplicación del banco. Lo mandé a tiempo para el viernes, pero allí aún era jueves.\nPor la tarde me escribió diciendo que había llegado. Los niños ya dormían.
+창 쪽	By the window	窓側	Junto a la ventana
+책상 사진 왔다. 서윤이는 창 쪽을 골랐다. 자기 방 생기면 창가에 놓겠다고 여기서도 그랬다.\n햇빛 때문에 화면이 안 보일 것 같아서 커튼 얘기를 쓰다가 지웠다.	A photo of the desk came. Seoyun chose the window side. Even here she’d said she’d put her desk by the window if she got her own room.\nI started typing about curtains because the sun might make the screen hard to see, then deleted it.	机の写真が届いた。ソユンは窓側を選んだ。自分の部屋ができたら窓辺に置くと、ここでも言っていた。\n日差しで画面が見づらいかと思ってカーテンの話を書きかけて、消した。	Llegó una foto del escritorio. Seoyun eligió el lado de la ventana. Ya decía aquí que, si tenía cuarto propio, lo pondría junto a la ventana.\nMe puse a escribirle sobre cortinas por si el sol le impedía ver la pantalla, pero lo borré.
+알람	Alarm	アラーム	Alarma
+내가 퇴근하면 거긴 애들 학교 갈 시간. 전학 첫날이라고 알람을 맞춰 뒀다.\n울렸을 때 아직 작업복 차림이었다. 뭐라고 보낼지 생각하다가 잠들었다.	When my shift ends, the kids are getting ready for school. Set an alarm for Seoyun’s first day at the new school.\nWhen it went off I was still in my work clothes. Fell asleep trying to think what to write.	僕が仕事を終えると、向こうは子どもたちが学校へ行く時間。転校初日だからアラームをセットした。\n鳴ったときはまだ作業着だった。何を送ろうか考えているうちに眠った。	Cuando salgo del trabajo allí es hora de ir al colegio. Puse una alarma para el primer día de Seoyun en el nuevo colegio.\nCuando sonó aún llevaba la ropa de trabajo. Me dormí pensando qué escribirle.
+연차	Annual leave	有休	Vacaciones
+이번 여름 표도 장바구니에서 없어졌다. 또 야간조가 비었다.\n표부터 사면 갈 수 있을 줄 알았는데 휴가 먼저 쓰는 사람이 있었다. 내년엔 연차표 뜨면 첫날에 이름 적기.	This summer’s ticket disappeared from the cart too. Another gap on the night shift.\nI thought I could go if I bought the ticket first, but someone had already booked leave. Next year, put my name down the day the sheet goes up.	今年の夏の航空券もカートから消えた。また夜勤に空きが出た。\n先に券を買えば行けると思ったけど、先に休みを取った人がいた。来年は有休表が出た日に名前を書く。	El billete de este verano también desapareció del carrito. Volvió a quedar un hueco en el turno de noche.\nCreí que comprando primero el billete podría ir, pero alguien ya había pedido vacaciones. El próximo año, apuntarme el primer día que salga la lista.
+같은 흰색인데 상자에 붙은 번호가 다르다. 교환 영수증 상자 안쪽에 넣었다.\n서윤이 책은 예전에 읽던 시리즈 두 권. 다음 권이 몇 번째였는지 몰라서 둘 다 샀다.	Same white sneakers, different number on the box. Put the exchange receipt inside.\nTwo books for Seoyun from the series she used to read. I couldn’t remember which one was next, so I bought both.	同じ白いスニーカーだけど箱の番号が違う。交換用のレシートは箱の中。\nソユンには前に読んでいたシリーズを二冊。続きが何巻か分からなかったから両方買った。	Las mismas zapatillas blancas, otro número en la caja. Dejé dentro el recibo para cambiarlas.\nPara Seoyun, dos libros de la serie que leía antes. Como no recordaba cuál iba después, compré los dos.
+복도 불	Hallway light	廊下の明かり	Luz del pasillo
+센서등이 두 번 꺼졌다. 다시 켜려고 발을 움직일 때마다 운동화 상자가 벽에 닿았다.\n집 안에서 그릇 부딪히는 소리가 났다. 애들 밥 다 먹기까지만 기다리려고 했다.	The motion light went out twice. Each time I moved my foot to bring it back on, the shoebox tapped the wall.\nI heard dishes clink inside. I meant to wait just until the kids finished eating.	センサーの明かりが二度消えた。つけようと足を動かすたび、靴の箱が壁に当たった。\n家の中から食器がぶつかる音がした。子どもたちが食べ終わるまで待つつもりだった。	La luz con sensor se apagó dos veces. Cada vez que movía un pie para encenderla, la caja de las zapatillas daba contra la pared.\nDentro sonaban los platos. Solo pensaba esperar a que los niños terminaran de cenar.
+충전기	Charger	充電器	Cargador
+가방 옆주머니에 여권. 충전기는 침대 머리맡에 뒀던 것 같은데 없다.\n가방이 갈 때보다 가볍다. 책 봉투는 그대로 들고 왔다.	Passport in the side pocket. I think I left the charger by the head of the bed. It isn’t here.\nMy bag is lighter than when I left. I brought back the bag with the books as it was.	かばんの横ポケットにパスポート。充電器は枕元に置いたはずだけど、ない。\n行きよりかばんが軽い。本の入った袋はそのまま持って帰った。	Pasaporte en el bolsillo lateral. Creo que dejé el cargador junto a la cabecera. Aquí no está.\nLa bolsa pesa menos que a la ida. Me traje la bolsa de los libros tal cual.
+전화 한 통	One phone call	一本の電話	Una llamada
+작년에 바뀐 건물 이름으로 검색하니까 나왔다. 그때 창이 컸던 방이 아직 있는지 물어봤다.\n몇 분이냐고 해서 한 명이라고 했다. 예약은 일주일로 잡았다.	It came up when I searched under the building’s new name. I asked if they still had the room with the big window.\nThey asked how many guests. I said one. Booked it for a week.	去年変わった建物の名前で検索したら出てきた。あの大きな窓の部屋がまだあるか聞いた。\n何名ですかと聞かれて、一人ですと答えた。一週間予約した。	Lo encontré buscando por el nombre nuevo del edificio. Pregunté si seguía estando la habitación de la ventana grande.\nMe preguntaron cuántos éramos. Dije que uno. Reservé para una semana.
+찬장	Cupboard	食器棚	Alacena
+컵 네 개. 예전에도 네 개였는지는 모르겠다.\n창 가까운 자리에만 컵 자국이 하나 있다. 마른 행주로 닦았는데 저녁에 보니 그대로다.	Four mugs. I don’t know if there were four before.\nOnly the place nearest the window has a mug ring. I rubbed it with a dry cloth, but that evening it was still there.	カップ四つ。前も四つだったかは分からない。\n窓に近い席だけにカップの跡が一つある。乾いた布巾で拭いたけど、夜見たらそのままだった。	Cuatro tazas. No sé si antes también había cuatro.\nSolo hay un cerco de taza en el sitio más cercano a la ventana. Lo froté con un paño seco, pero por la noche seguía allí.
+작은 불	A small light	小さな明かり	Una luz pequeña
+서윤이는 밤에 물 마시러 나올 때 이것만 켰다. 애가 떠난 뒤에도 한동안 밤마다 켜뒀다.	When Seoyun got up for water at night, this was the only light she switched on. For a while after she left, I still turned it on every night.	ソユンが夜に水を飲みに出てくると、明かりはこれだけつけた。あの子がいなくなってからも、しばらく毎晩つけていた。	Cuando Seoyun se levantaba de noche a beber agua, solo encendía esta luz. Durante un tiempo, después de que se fuera, seguí encendiéndola todas las noches.
+컵 두 개	Two cups	二つのカップ	Dos tazas
+서윤이가 온다고 해서 컵을 두 개 꺼냈다. 돌아가는 비행기 시간이 바뀌었다는 문자가 왔다.	Seoyun said she was coming, so I took out two mugs. Then came a text saying the time of her flight back had changed.	ソユンが来ると言うのでカップを二つ出した。帰りの便の時間が変わったとメッセージが来た。	Como Seoyun dijo que venía, saqué dos tazas. Luego me escribió que había cambiado la hora del vuelo de vuelta.
+고무줄 세 개	Three hair ties	三本のゴム	Tres gomas de pelo
+서윤이가 식탁 의자에 무릎을 꿇고 내 머리를 묶어 줬다. 그날 저녁엔 뒤통수에 고무줄이 세 개나 달린 채로 설거지를 했다.	Seoyun knelt on the dining chair and tied up my hair. That evening I did the dishes with three hair ties at the back of my head.	ソユンは食卓の椅子にひざをついて、僕の髪を結んでくれた。その晩は後ろ頭にゴムを三本つけたまま皿を洗った。	Seoyun se arrodilló en la silla del comedor y me recogió el pelo. Esa noche lavé los platos con tres gomas puestas en la nuca.
+귤 한 알	One tangerine	みかん一つ	Una mandarina
+소파에 모여 앉으면 가운데 앉은 사람이 귤을 깠다. 막내는 흰 실까지 하나씩 떼 주느라 우리 셋은 손바닥을 펴고 한참 기다렸다.	When we all sat on the sofa, whoever was in the middle peeled the tangerine. The little one picked off every white thread, so the three of us waited a long time with our palms open.	ソファに集まると、真ん中の人がみかんをむいた。下の子は白い筋まで一本ずつ取るから、残りの三人は手のひらを出してずいぶん待った。	Cuando nos sentábamos juntos en el sofá, quien estaba en medio pelaba la mandarina. El peque quitaba hasta las hebras blancas, una a una, y los otros tres esperábamos un buen rato con la mano abierta.
+만두 귀	Dumpling ears	餃子の耳	Las puntas de las empanadillas
+넷이 식탁에 둘러앉아 빚은 만두를 한꺼번에 쪘다. 뚜껑을 열면 막내는 양쪽 귀를 꼭 붙여 놓은 자기 것부터 골라냈다.	We steamed all the dumplings the four of us had made around the table. When we lifted the lid, the little one picked out the ones with both corners pinched together first. Those were theirs.	四人で食卓を囲んで包んだ餃子を一度に蒸した。ふたを開けると、下の子は両端をぎゅっとくっつけた自分の餃子から取り分けた。	Cocinamos al vapor todas las empanadillas que preparamos los cuatro alrededor de la mesa. Al levantar la tapa, el peque buscó primero las suyas, las de las dos puntas bien pegadas.
+맨 아래 칸	The bottom shelf	一番下の段	El estante de abajo
+비 오는 날이면 애들 엄마가 현관 수납장 맨 아래 칸에서 수건을 꺼냈다. 내가 장화를 한 짝씩 벗기면 그 옆에서 발가락 사이까지 닦아 줬다.	On rainy days their mom took towels from the bottom shelf of the entryway cabinet. As I pulled off their boots one at a time, she dried between their toes.	雨の日は子どもたちの母親が玄関収納の一番下からタオルを出した。僕が長靴を片方ずつ脱がせると、隣で足の指の間まで拭いてくれた。	Cuando llovía, su madre sacaba toallas del estante de abajo del armario de la entrada. Yo les quitaba las botas una a una y ella les secaba hasta entre los dedos.
+둘째 칸	Second shelf	二段目	El segundo estante
+서윤이는 다 읽은 책을 둘째 칸에 눕혀 뒀다. 그게 막내한테 이제 가져가도 된다는 표시란 걸 나만 몰랐다.	Seoyun laid the books she’d finished flat on the second shelf. I was the only one who didn’t know that meant the little one could take them now.	ソユンは読み終わった本を二段目に寝かせて置いた。もう下の子が持っていっていいという合図だと、僕だけ知らなかった。	Seoyun dejaba los libros que ya había leído tumbados en el segundo estante. Yo era el único que no sabía que eso quería decir que el peque ya podía llevárselos.
+큰 우산	A big umbrella	大きな傘	Un paraguas grande
+현관엔 네 식구 우산이 셋뿐이었다. 애들 엄마랑 큰 우산 하나를 쓰고 돌아오면 내 왼쪽 어깨와 그 사람 오른쪽 어깨가 젖어 있었다.	There were only three umbrellas for four of us. When their mom and I came back under one big umbrella, my left shoulder and her right were wet.	玄関には四人家族の傘が三本しかなかった。子どもたちの母親と大きな傘を分け合って帰ると、僕の左肩と彼女の右肩が濡れていた。	En la entrada solo había tres paraguas para cuatro. Cuando su madre y yo volvíamos bajo el mismo paraguas grande, mi hombro izquierdo y su derecho llegaban mojados.

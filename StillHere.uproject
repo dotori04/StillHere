@@ -1,0 +1,50 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "",
+  "Description": "",
+  "Modules": [
+    {
+      "Name": "StillHere",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "ModelingToolsEditorMode",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    },
+    {
+      "TargetAllowList": [
+        "Editor"
+      ],
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "TargetAllowList": [
+        "Editor"
+      ],
+      "Enabled": true,
+      "Name": "ToolsetRegistry"
+    },
+    {
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ],
+      "Name": "ModelContextProtocol"
+    },
+    {
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ],
+      "Name": "AllToolsets"
+    }
+  ]
+}

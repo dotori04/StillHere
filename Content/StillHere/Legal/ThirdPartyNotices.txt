@@ -1,0 +1,35 @@
+Still Here
+
+Still Here uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+Fonts
+
+Nanum Gothic — Copyright (c) 2010, NHN Corporation.
+SIL Open Font License, Version 1.1. See NanumGothic_License.txt.
+
+Droid Sans Fallback — The Android Open Source Project.
+Apache License, Version 2.0. See DroidSansFallback_License.txt.
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Street Lamp — Krayton Gaming
+https://www.fab.com/listings/c31f59e9-6239-421d-9f1c-2b462450a682
+Adapted and incorporated into the cabin exterior lighting.
+
+Free Thunder Sounds — Gregor Quendel - Cinematic Sound Design
+https://www.fab.com/listings/c832a656-f75c-45fc-bdb1-8fb702a7ba90
+Incorporated into the storm sound effects with in-game playback and volume controls.
+
+Wooden Door — Kayozz
+https://www.fab.com/listings/98f672ef-096b-41be-8431-18988be2ece1
+Wood texture maps adapted for the cabin door material.
+
+Modern Rectangular Bathroom Sink with Chrome Faucet Set — dimension Dazzle
+https://www.fab.com/listings/295a050e-9c72-47cb-bae7-a93d7c119069
+Imported and incorporated into the cabin bathroom.
+
+Living Room Furniture - One Colour — ATD-London
+https://sketchfab.com/3d-models/living-room-furniture-one-colour-3f37d3b964614a0285e8a0c53a9adf6c
+An extracted furniture model and its material were incorporated into the cabin.
